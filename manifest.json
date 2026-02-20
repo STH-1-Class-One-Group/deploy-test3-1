@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Algorithm Cleaner MVP",
+  "version": "1.0",
+  "description": "버튼 클릭 한 번으로 유튜브 알고리즘 시청/검색 기록을 초기화합니다.",
+  "permissions": ["tabs", "scripting"],
+  "host_permissions": [
+    "*://myactivity.google.com/*",
+    "*://accounts.google.com/*" 
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
